@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.netlify/
+coverage/
+.DS_Store
+*.local
+.env
+.env.*
+
+# Local prototype leftovers. Health logs never belong in git.
+qndt_local.db
+__pycache__/
+*.py[cod]
+.venv/
+.build-venv/
+build/
+*.exe
